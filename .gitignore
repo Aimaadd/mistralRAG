@@ -37,6 +37,9 @@ rag_index/
 *.faiss
 
 
+# PDFs
+*.pdf
+
 # OS
 .DS_Store
 Thumbs.db
