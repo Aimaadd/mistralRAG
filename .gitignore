@@ -38,6 +38,10 @@ rag_index/
 
 # Qwen
 .qwen/
+QWEN.md
+
+# PDFs
+*.pdf
 
 # OS
 .DS_Store
